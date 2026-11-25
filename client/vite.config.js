@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: process.env.GITHUB_PAGES === 'true' ? '/Studetn_attendent/' : '/',
+  base: './',
   plugins: [
     react(),
     tailwindcss()
